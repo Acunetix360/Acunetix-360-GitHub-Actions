@@ -1,6 +1,6 @@
 {
   "name": "acunetix-360-scan-action",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "This action requests a scan on Acunetix 360.",
   "main": "index.js",
   "scripts": {
